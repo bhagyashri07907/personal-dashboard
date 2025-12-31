@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Dashboard</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER SECTION ===== -->
+    <header class="header">
+        <div class="profile">
+            <img src="assets/images/profile.png" alt="Profile Image" class="profile-img">
+            <div class="profile-text">
+                <h2>Hello, Bhagyashri 👋</h2>
+                <p>Welcome back to your dashboard</p>
+            </div>
+        </div>
+
+        <div class="clock">
+            <h3 id="time">00:00</h3>
+            <p id="greeting">Good Day</p>
+        </div>
+        <button id="themeToggle" class="theme-btn">🌙</button>
+    </header>
+
+    <!-- ===== MAIN DASHBOARD ===== -->
+    <main class="dashboard">
+
+        <!-- TO-DO SECTION -->
+        <section class="card todo">
+            <h3>📝 To-Do List</h3>
+
+            <div class="todo-input">
+                <input type="text" placeholder="Add a new task">
+                <button>Add</button>
+            </div>
+
+            <ul class="todo-list">
+                <!-- Tasks will appear here -->
+            </ul>
+        </section>
+
+        <!-- WEATHER SECTION -->
+        <section class="card weather" id="weatherCard">
+            <h3>🌤 Weather</h3>
+            <div class="weather-icon" id="weatherIcon">🌤</div>
+            <p class="city">City Name</p>
+            <p class="temperature">-- °C</p>
+            <p class="condition">Condition</p>
+        </section>
+
+        <!-- STATS SECTION -->
+        <section class="card stats">
+            <h3>📊 Productivity</h3>
+            <p>Total Tasks: <span id="totalTasks">0</span></p>
+            <p>Completed: <span id="completedTasks">0</span></p>
+
+            <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+            </div>
+
+            <p class="progress-text" id="progressText">0% Completed</p>
+        </section>
+
+
+
+    </main>
+
+    <!-- JavaScript file -->
+    <script src="js/script.js"></script>
+</body>
+</html>

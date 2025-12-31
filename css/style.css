@@ -1,0 +1,266 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+    background-color: #f7f8fc;
+    color: #2d2d2d;
+    padding: 20px;
+}
+
+/* ===== HEADER ===== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 20px 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+}
+
+/* Profile section */
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.profile-img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #cdb4db;
+}
+
+.profile-text h2 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.profile-text p {
+    font-size: 14px;
+    color: #777;
+}
+
+/* Clock */
+.clock {
+    text-align: right;
+}
+
+.clock h3 {
+    font-size: 26px;
+    color: #6c63ff;
+}
+
+.clock p {
+    font-size: 14px;
+    color: #888;
+}
+
+/* ===== DASHBOARD GRID ===== */
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* ===== CARD DESIGN ===== */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+/* ===== TODO SECTION ===== */
+.todo-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.todo-input input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+.todo-input button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: #ffc8dd;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.todo-input button:hover {
+    background-color: #ffafcc;
+}
+
+.todo-list {
+    list-style: none;
+}
+
+.todo-list li {
+    padding: 8px 10px;
+    background: #f7f8fc;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+/* ===== WEATHER ===== */
+.weather p {
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+/* ===== STATS ===== */
+.stats p {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .clock {
+        text-align: left;
+    }
+}
+/* ===== THEME TOGGLE BUTTON ===== */
+.theme-btn {
+    background: #e0e0ff;
+    border: none;
+    border-radius: 50%;
+    padding: 10px 14px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* ===== DARK MODE ===== */
+body.dark {
+    background-color: #1e1e2f;
+    color: #f2f2f2;
+}
+
+body.dark .header,
+body.dark .card {
+    background-color: #2a2a3d;
+    box-shadow: none;
+}
+
+body.dark .profile-text p,
+body.dark .clock p {
+    color: #bbb;
+}
+
+body.dark .todo-input input {
+    background-color: #3a3a55;
+    color: white;
+    border: none;
+}
+
+body.dark .todo-list li {
+    background-color: #3a3a55;
+}
+
+body.dark .theme-btn {
+    background: #444;
+}
+/* ===== COMPLETED TASK ===== */
+.todo-list li.completed {
+    text-decoration: line-through;
+    color: #888;
+    opacity: 0.7;
+}
+.weather {
+    text-align: center;
+}
+
+.weather .temperature {
+    font-size: 28px;
+    font-weight: 600;
+    color: #6c63ff;
+}
+
+/* ===== PRODUCTIVITY PROGRESS BAR ===== */
+.progress-container {
+    width: 100%;
+    height: 12px;
+    background-color: #e6e6f0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 10px 0;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #cdb4db, #ffc8dd);
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+
+.progress-text {
+    font-size: 14px;
+    color: #666;
+}
+
+/* ===== WEATHER ICON ===== */
+.weather-icon {
+    font-size: 48px;
+    margin: 10px 0;
+}
+
+/* ===== WEATHER BACKGROUNDS ===== */
+.weather.sunny {
+    background: linear-gradient(135deg, #fff1c1, #ffd6a5);
+}
+
+.weather.cloudy {
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+}
+
+.weather.rainy {
+    background: linear-gradient(135deg, #cfd9df, #a6c0fe);
+}
+
+.weather.snowy {
+    background: linear-gradient(135deg, #f0f4ff, #dfe9f3);
+}
+
+.weather.haze {
+    background: linear-gradient(135deg, #3a3f58, #2a2e45);
+}
+
+
+.weather.default {
+    background: white;
+}
